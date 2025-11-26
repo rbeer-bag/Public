@@ -1,2 +1,2 @@
 # Public
-Pubic Rep
+Public Rep
